@@ -1,0 +1,208 @@
+body {
+    background-color: #D2D4DA;
+}
+
+.main {
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 75px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 100 vh;
+
+
+}
+
+
+.header {
+
+    background-color: lightgray;
+    color: rgb(0, 2, 0);
+    padding: 8px;
+}
+
+.task {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 100px;
+}
+
+.task h2 {
+    font-size: 20px;
+    color: #3a3535;
+    font-family: Monospace ;
+}
+
+.task p {
+    font-size: 13px;
+    color: #828081;
+    margin-top: 4px;
+}
+
+.task button {
+    background-color: #e1efff;
+    border: 15px  #1148a7;
+    border-radius: 12px ;
+    padding:14px 18px;
+    color:#1148a7;
+    margin-bottom: 27px;;
+
+}
+
+.inttext {
+
+ 
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.list li {
+    text-align: center;
+    /* background-color: #ffffff; */
+    border-radius: 10px solid #ddd;
+    color: #090909; 
+    padding: 8px;
+    margin: 8px;
+ padding-right:42px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.circle1{
+    border-radius: 10px;
+    margin-left: 10px;
+       display: flex;
+    color: #2563eb;
+    background: rgb(231, 240, 255, 1);
+    padding: 5px 7px;
+    cursor:pointer;
+    border: none;
+    border-radius:4px;  
+    gap :6px;
+    align-items: center;
+    font-weight: 500;
+        margin-left: 10px;
+
+}
+
+.circle2 {
+    border-radius: 10px;
+    margin-left: 10px;
+       display: flex;
+    color: #2563eb;
+    background: rgb(231, 240, 255, 1);
+    padding: 5px 7px;
+    cursor:pointer;
+    border: none;
+    border-radius:4px;  
+    gap :6px;
+    align-items: center;
+    font-weight: 500;
+        margin-left: 10px;
+        margin-Top: 7px;
+
+}
+.edit {
+    margin-bottom: 10px;
+
+}
+
+.add-btn {
+      display: flex;
+    color: #2563eb;
+    background: rgb(231, 240, 255, 1);
+    padding: 10px 14px;
+    cursor:pointer;
+    border: none;
+    border-radius:12px;  
+    gap :6px;
+    align-items: center;
+    font-weight: 500;
+        margin-left: 10px;
+
+}
+
+/* .add-circle
+{
+    display: flex;
+    color: #2563eb;
+    background: rgb(231, 240, 255, 1);
+    padding: 10px 14px;
+    cursor:pointer;
+    border: none;
+    border-radius:12px;  
+    gap :6px;
+    align-items: center;
+    font-weight: 500;
+        margin-left: 10px;
+
+
+} */
+.overall {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    ;
+}
+
+.task-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-left:17px
+}
+
+.task-card {
+  background: white;
+  border-radius: 2px;
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+}
+
+.task-actions {
+  
+  gap: 10px;
+  align-items: center;
+}
+
+
+.btn{
+    padding: 14px 18px;
+     box-shadow: 0px 3px 8px;
+    color: #1352a5;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-weight: 500;
+    margin-top: 100px;
+    
+}
+
+.text{
+    font-family: Arial, sans-serif;
+    margin-left:auto ;
+    font-size: 15px;
+    
+}
